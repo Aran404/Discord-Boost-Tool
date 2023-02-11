@@ -1,0 +1,14 @@
+{
+    "license": "",
+    "proxyless": true,
+    "apiKey": "",
+    "fingerprinting": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36",
+        "chromeVersion": "105.0.0.0",
+        "clientTimeout": 60
+    },
+    "watermark": {
+        "nickname": "AransOT",
+        "bio": "Boost Tool Test"
+    }
+}
